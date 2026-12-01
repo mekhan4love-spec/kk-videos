@@ -6,7 +6,7 @@ description: "Autopilot for @1minfinance007: research a true money story, write 
 # Money Story Shorts — topic → script → voice → animated Reel → posted
 
 One run makes **one** finished Reel for Instagram **@1minfinance007** (economics and money stories, international
-audience, prices in USD) and schedules it. Two scheduled runs a day (slot A posts 10:00, slot B 18:00, Asia/Riyadh).
+audience, prices in USD) and schedules it. Two scheduled runs a day (slot A posts 17:00, slot B 21:00, Asia/Riyadh — tuned for US/UK/India).
 
 The look is locked: flat 2D bean-head cartoon characters (canvas "cards") inside a lit 3D toon world with black ink
 outlines, painted textures, depth of field, bloom, grain and gliding curved cameras — the Newton / Emu War look.
@@ -49,7 +49,7 @@ voice 5, build 40–60, stills 10, render ~90 (3 s/frame on 2 CPUs), audio/capti
 1. Hosting repo: if `/home/claude/kk-videos` is missing, call `add_repo` (owner `mekhan4love-spec`, repo `kk-videos`,
    access `push`), run the clone command it returns into `/home/claude/kk-videos`, then `register_repo_root`.
    `git pull` if it exists. The repo holds `skill/money-story-shorts/` (this skill) and `topics_log.md`.
-2. Read `topics_log.md` (repo root). Slot: from the run prompt (A = 10:00, B = 18:00). Next id = last `finNN` + 1.
+2. Read `topics_log.md` (repo root). Slot: from the run prompt (A = 17:00, B = 21:00). Next id = last `finNN` + 1.
 3. `bash <skill>/tools/setup.sh ~/shorts/<id>-<slug-later>` can wait until the topic is picked (Stage 3).
 
 ### Stage 1 — Find the best topic of the day
@@ -133,7 +133,7 @@ Check `ls frames_raw | wc -l` = TOTAL and grep the log for `Shader Error`/`pagee
 1. `bash <skill>/tools/publish.sh "out/<Title>.mp4" <id>-<seo-keywords> /home/claude/kk-videos` → `RAW_URL`.
 2. Research hashtags (one quick search for what's active in finance/money Reels this week), write the caption, alt text,
    YouTube title + description.
-3. Post time: today at the slot time (A 10:00 / B 18:00 Riyadh); if < 20 min away or past → now + 20 min. Check
+3. Post time: today at the slot time (A 17:00 / B 21:00 Riyadh); if < 20 min away or past → now + 20 min. Check
    `getScheduledPosts` so no two Reels are within 3 h.
 4. `createScheduledPost` (blogId 8455836, Reel, `autoPublish: true`, `isAiGenerated: true`). Review mode → `createScheduledPostForReview`.
 5. Append the row to `topics_log.md` in the repo, commit as kk and push.

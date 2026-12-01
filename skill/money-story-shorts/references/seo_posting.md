@@ -8,11 +8,13 @@
 
 ## Metricool
 - Brand: `1minfinance007`, blogId **8455836**, timezone **Asia/Riyadh**. Check `getBrandSettings` once per run for the networks connected.
-- Best times from Metricool data: **10:00** (best) and **18:00** (second). Slot A video posts at 10:00, slot B at 18:00.
+- Post times for a global English audience (Riyadh time): **slot A 17:00** (= 2 pm UK, 7:30 pm India, 9 am US East) and
+  **slot B 21:00** (= 1 pm US East, 10 am US West, 6 pm UK). After 2+ weeks, check Instagram Insights → top countries and shift toward
+  the biggest country's evening if one dominates.
   If that time is less than 20 minutes away or past, post at now + 20 minutes (rounded up to 5 min).
 - Before scheduling, `getScheduledPosts` for today and tomorrow: never two Reels within 3 hours, never the same topic twice.
   If the slot is already taken (or another Reel is within 3 h of it), post at the first free time that is 3 h after the
-  existing Reel and at least 20 minutes from now (e.g. 10:00 taken → 13:00).
+  existing Reel and at least 20 minutes from now (e.g. 17:00 taken → 20:00).
 - `createScheduledPost` info (Instagram Reel):
 ```json
 {"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "", "hasNotReadNotes": false,
@@ -22,7 +24,7 @@
  "shortener": false, "smartLinkData": {"ids": []}, "text": "<caption>",
  "instagramData": {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": true}}
 ```
-- The tool also takes a top-level `date` (ISO with offset, Riyadh = `+03:00`, e.g. `2026-12-03T10:00:00+03:00`) and `blogId` "8455836".
+- The tool also takes a top-level `date` (ISO with offset, Riyadh = `+03:00`, e.g. `2026-12-03T21:00:00+03:00`) and `blogId` "8455836".
 - Today (Dec 2026) the brand has only Instagram connected (`networksData.instagramData`). If `getBrandSettings` ever shows
   YouTube, schedule a second post with `providers: [{"network": "youtube"}]` and
   `"youtubeData": {"title": "<≤70 chars, ends with #shorts>", "type": "short", "privacy": "public", "madeForKids": false, "isAiGeneratedContent": true, "category": "EDUCATION"}`,

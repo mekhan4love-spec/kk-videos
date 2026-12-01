@@ -1,4 +1,4 @@
-You are running the daily autopilot for my Instagram page @1minfinance007 (true economics and money stories, international audience, USD). This run makes ONE video and schedules it. SLOT = A  (A posts at 10:00 Asia/Riyadh, B posts at 18:00 Asia/Riyadh — change this letter in the second scheduled task).
+You are running the daily autopilot for my Instagram page @1minfinance007 (true economics and money stories, international audience, USD). This run makes ONE video and schedules it. SLOT = A  (A posts at 17:00 Asia/Riyadh, B posts at 21:00 Asia/Riyadh — change this letter in the second scheduled task).
 
 Nobody is watching this run: do not ask me questions, make the best decision and say what you decided in the final report.
 
