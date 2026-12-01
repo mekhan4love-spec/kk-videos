@@ -11,6 +11,8 @@
 - Best times from Metricool data: **10:00** (best) and **18:00** (second). Slot A video posts at 10:00, slot B at 18:00.
   If that time is less than 20 minutes away or past, post at now + 20 minutes (rounded up to 5 min).
 - Before scheduling, `getScheduledPosts` for today and tomorrow: never two Reels within 3 hours, never the same topic twice.
+  If the slot is already taken (or another Reel is within 3 h of it), post at the first free time that is 3 h after the
+  existing Reel and at least 20 minutes from now (e.g. 10:00 taken → 13:00).
 - `createScheduledPost` info (Instagram Reel):
 ```json
 {"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "", "hasNotReadNotes": false,
