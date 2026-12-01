@@ -1,0 +1,45 @@
+# SEO + posting for @1minfinance007 (Instagram Reels via Metricool, GitHub-hosted video)
+
+## Hosting (always GitHub)
+- `bash tools/publish.sh out/<Title>.mp4 <slug>` copies an upload version into the public repo
+  `mekhan4love-spec/kk-videos` under `videos/`, commits as kk, pushes, waits for the raw link and prints `RAW_URL=...`.
+- Slug = SEO file name: lowercase keywords, hyphens, numbered: `fin07-tulip-mania-first-stock-bubble`.
+- Never upload to temp file hosts (blocked, and they leak).
+
+## Metricool
+- Brand: `1minfinance007`, blogId **8455836**, timezone **Asia/Riyadh**. Check `getBrandSettings` once per run for the networks connected.
+- Best times from Metricool data: **10:00** (best) and **18:00** (second). Slot A video posts at 10:00, slot B at 18:00.
+  If that time is less than 20 minutes away or past, post at now + 20 minutes (rounded up to 5 min).
+- Before scheduling, `getScheduledPosts` for today and tomorrow: never two Reels within 3 hours, never the same topic twice.
+- `createScheduledPost` info (Instagram Reel):
+```json
+{"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "", "hasNotReadNotes": false,
+ "media": ["<RAW_URL>"], "videoCoverMilliseconds": 1500, "mediaAltText": ["<one-sentence alt text with the main keyword>"],
+ "providers": [{"network": "instagram"}],
+ "publicationDate": {"dateTime": "YYYY-MM-DDTHH:MM:00", "timezone": "Asia/Riyadh"},
+ "shortener": false, "smartLinkData": {"ids": []}, "text": "<caption>",
+ "instagramData": {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": true}}
+```
+- The tool also takes a top-level `date` (ISO with offset, Riyadh = `+03:00`, e.g. `2026-12-03T10:00:00+03:00`) and `blogId` "8455836".
+- Today (Dec 2026) the brand has only Instagram connected (`networksData.instagramData`). If `getBrandSettings` ever shows
+  YouTube, schedule a second post with `providers: [{"network": "youtube"}]` and
+  `"youtubeData": {"title": "<≤70 chars, ends with #shorts>", "type": "short", "privacy": "public", "madeForKids": false, "isAiGeneratedContent": true, "category": "EDUCATION"}`,
+  text = the YouTube description.
+- Review mode (when the user turns it on): use `createScheduledPostForReview` instead, so the Reel waits for approval in Metricool.
+- Pick a `videoCoverMilliseconds` where the hook image is strongest (usually 1000–2500 ms, never a flash frame).
+
+## Caption formula (Instagram search + Google indexing)
+1. Line 1 (≤ 125 chars, shows before "more"): the main keyword phrase + the hook.
+   e.g. `Isaac Newton lost a fortune in the South Sea Bubble stock market crash of 1720.`
+2. Blank line, 2–4 short lines of the story's lesson with 1–2 secondary keywords
+   (stock market crash, investing mistakes, financial history, money lesson, FOMO, bubble).
+3. A question that invites comments: `Would you have sold? 👇`
+4. `Follow @1minfinance007 for 1-minute money stories.`
+5. 3–5 hashtags, researched each run: 1 broad (#finance or #investing), 1–2 niche (#financialhistory #stockmarketcrash),
+   1 topic tag (#southseabubble), optionally #moneylessons. No banned/spammy tags, no 30-tag walls.
+- Alt text: one plain sentence describing the video with the main keyword.
+- On screen and in the voice: say the main keyword (Instagram reads both).
+- YouTube (when connected): title `<Curiosity title> #shorts` (≤ 70 chars), description = caption lines 1–3 + 3 hashtags.
+
+## Ready-to-post text the user expects in every run report
+- IG caption (full), hashtags, alt text, the chosen post time, and the YouTube title + description (even if YouTube is not connected, so they can upload by hand).

@@ -1,0 +1,14 @@
+<!doctype html><html><body style="margin:0;background:#9fb7d6">
+<canvas id="c" width="2400" height="1100"></canvas>
+<script type="module">
+import * as T from "./toon.js"; import * as C from "./castdefs.js";
+const g = document.getElementById("c").getContext("2d");
+const cell = (i, fn) => { g.save(); g.translate(i * 480 - 60, 40); g.scale(0.8, 0.8); fn(new T.Pen(g)); g.restore(); };
+const L = -Math.PI * 2 / 3;
+cell(0, (p) => T.bodyFrontX(p, C.NEWTON, { expr: "smile", armR: "hip", seed: 3, light: L }));
+cell(1, (p) => T.bodyFrontX(p, C.NEWTON, { expr: "nervous", mode: "sit", armL: "knee", armR: "knee", seed: 3, light: L }));
+cell(2, (p) => T.bodyFrontX(p, C.TRADER(0), { expr: "laugh", armR: "flag", wave: 0.2, seed: 5, light: L }));
+cell(3, (p) => T.bodyFrontX(p, C.TRADER(1), { expr: "grin", armL: "up", armR: "up", seed: 7, light: L }));
+cell(4, (p) => T.bodyFrontX(p, C.TRADER(2), { expr: "shock", armL: "temple", armR: "temple", seed: 9, light: L }));
+window.done = true;
+</script></body></html>
