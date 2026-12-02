@@ -41,6 +41,9 @@ def save(path, x):
 def whisper_words(path):
     from faster_whisper import WhisperModel
     m = WhisperModel("base.en", device="cpu", compute_type="int8")
+    import subprocess as _sp, numpy as _np
+    _raw = _sp.run(["ffmpeg", "-v", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout
+    path = _np.frombuffer(_raw, _np.float32)  # decode with ffmpeg (newer PyAV breaks faster-whisper's decoder)
     segs, _ = m.transcribe(path, word_timestamps=True, beam_size=5, vad_filter=False)
     out = []
     for s in segs:
