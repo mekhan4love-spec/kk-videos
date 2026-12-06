@@ -47,7 +47,7 @@ for name in sorted(os.listdir(a.src)):
         if not shown:
             continue
         cur = max(shown, key=lambda x: x[1])[0]
-        sp = base.getlength(" ")
+        sp = base.getlength(" ") + 26  # room for the 8 px stroke + the pop-in scale
         widths = [base.getlength(w) for w, _ in words]
         total = sum(widths) + sp * (len(words) - 1)
         if total > 900:
