@@ -133,14 +133,14 @@ Check `ls frames_raw | wc -l` = TOTAL and grep the log for `Shader Error`/`pagee
 1. `bash <skill>/tools/publish.sh "out/<Title>.mp4" <id>-<seo-keywords> /home/claude/kk-videos` → `RAW_URL`.
 2. Research hashtags (one quick search for what's active in finance/money Reels this week), write the caption, alt text,
    YouTube title + description.
-3. Post time: today at the slot time (A 17:00 / B 21:00 Riyadh); if < 20 min away or past → now + 20 min. Check
-   `getScheduledPosts` so no two Reels are within 3 h.
-4. `createScheduledPost` (blogId 8455836, Reel, `autoPublish: true`, `isAiGenerated: true`). Review mode → `createScheduledPostForReview`.
+3. Post time: the slot time (A 20:00 / B 03:00 Riyadh); if < 20 min away or past → now + 20 min. Check
+   Buffer `list_posts` so no two Reels are within 3 h.
+4. Schedule with **Buffer** (channelId 6b1e9ccace80d47a499c7135, Reel, isAiGenerated true) as in references/seo_posting.md. Metricool is no longer used (account limit).
 5. Append the row to `topics_log.md` in the repo, commit as kk and push.
 
 ### Stage 10 — Report
 `SendUserMessage` with: title, length, post time, topic sources, the full caption + hashtags + alt text, YouTube title +
-description, the raw link, Metricool post id, and any fallback used. `SendUserFile` the final MP4 (status proactive).
+description, the raw link, Buffer post id, and any fallback used. `SendUserFile` the final MP4 (status proactive).
 If the run failed, say at which stage and what's left (the video stays in the repo/project for a manual post).
 
 ## Manual mode (the user is chatting)

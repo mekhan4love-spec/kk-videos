@@ -1,4 +1,13 @@
-# SEO + posting for @1minfinance007 (Instagram Reels via Metricool, GitHub-hosted video)
+# SEO + posting for @1minfinance007 (Instagram Reels via BUFFER, GitHub-hosted video)
+
+## Posting = Buffer (since 2026-12-15; Metricool hit its account limit, its posts fail)
+- Organization 6b03e37d12564df4efd09834, Instagram channel `1minfinance007` = channelId **6b1e9ccace80d47a499c7135**, timezone Asia/Riyadh.
+- `upload_asset` with url = RAW_URL (wait for status ready via `list_assets`).
+- `list_posts` for the channel first: never two Reels within 3 h; free plan allows max 10 scheduled posts.
+- `create_post`: schedulingType "automatic", mode "customScheduled", dueAt "YYYY-MM-DDTHH:MM:00+03:00" (slot time, or now + 20 min if too close/passed),
+  assets [{video:{id, metadata:{thumbnailOffset: 1500}}}], metadata.instagram {type:"reel", shouldShareToFeed:true, isAiGenerated:true}, text = caption.
+- No alt-text field for video in Buffer: still write alt text for the report. Confirm with `get_post` (status scheduled/sent, not error). Log the Buffer post id.
+- The Metricool section below is kept for reference only; do not use it unless the user says so.
 
 ## Hosting (always GitHub)
 - `bash tools/publish.sh out/<Title>.mp4 <slug>` copies an upload version into the public repo
