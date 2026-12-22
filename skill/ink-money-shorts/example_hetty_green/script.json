@@ -1,0 +1,178 @@
+{
+ "voices": {
+  "adrian": "el/adrian.wav",
+  "het": "el/het.wav",
+  "ban1": "el/ban1.wav",
+  "ban2": "el/ban2.wav"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "n",
+   "src": "adrian",
+   "text": "New York City was running out of money. So it went begging, to a woman Wall Street called a witch.",
+   "gap": 0.2
+  },
+  {
+   "id": "ban1",
+   "who": "b",
+   "src": "ban1",
+   "text": "Ha! Somebody give that old witch a nickel!",
+   "gap": 0.42
+  },
+  {
+   "id": "kept",
+   "who": "n",
+   "src": "adrian",
+   "text": "She kept it.",
+   "gap": 0.72
+  },
+  {
+   "id": "dress",
+   "who": "n",
+   "src": "adrian",
+   "text": "Same black dress, year after year.",
+   "gap": 0.2
+  },
+  {
+   "id": "stamp",
+   "who": "n",
+   "src": "adrian",
+   "text": "They say she once spent hours hunting for a two-cent stamp.",
+   "gap": 0.24
+  },
+  {
+   "id": "office",
+   "who": "n",
+   "src": "adrian",
+   "text": "She wouldn't even pay for an office. She just worked at her bank.",
+   "gap": 0.3
+  },
+  {
+   "id": "notice",
+   "who": "n",
+   "src": "adrian",
+   "text": "But she noticed something.",
+   "gap": 0.34
+  },
+  {
+   "id": "rich",
+   "who": "n",
+   "src": "adrian",
+   "text": "The richest men on the street kept coming to her, trying to sell their mansions.",
+   "gap": 0.22
+  },
+  {
+   "id": "cars",
+   "who": "n",
+   "src": "adrian",
+   "text": "Their cars!",
+   "gap": 0.34
+  },
+  {
+   "id": "why",
+   "who": "a",
+   "src": "het",
+   "text": "Now why would they need cash?",
+   "gap": 0.4
+  },
+  {
+   "id": "piled",
+   "who": "n",
+   "src": "adrian",
+   "text": "So she quietly piled up hers.",
+   "gap": 0.42
+  },
+  {
+   "id": "oct",
+   "who": "n",
+   "src": "adrian",
+   "text": "October, 1907.",
+   "gap": 0.26
+  },
+  {
+   "id": "panic",
+   "who": "n",
+   "src": "adrian",
+   "text": "Panic!",
+   "gap": 0.22
+  },
+  {
+   "id": "stocks",
+   "who": "n",
+   "src": "adrian",
+   "text": "Stocks fell almost half from their peak.",
+   "gap": 0.24
+  },
+  {
+   "id": "banks",
+   "who": "n",
+   "src": "adrian",
+   "text": "Banks stopped lending.",
+   "gap": 0.26
+  },
+  {
+   "id": "city",
+   "who": "n",
+   "src": "adrian",
+   "text": "The city needed money, fast.",
+   "gap": 0.4
+  },
+  {
+   "id": "had",
+   "who": "n",
+   "src": "adrian",
+   "text": "And she had it.",
+   "gap": 1.7
+  },
+  {
+   "id": "one",
+   "who": "n",
+   "src": "adrian",
+   "text": "One point one million dollars.",
+   "gap": 0.34
+  },
+  {
+   "id": "today",
+   "who": "n",
+   "src": "adrian",
+   "text": "About thirty-three million today.",
+   "gap": 0.8
+  },
+  {
+   "id": "ban2",
+   "who": "b",
+   "src": "ban2",
+   "text": "Ma'am... could you spare a small loan?",
+   "gap": 0.55
+  },
+  {
+   "id": "back",
+   "who": "a",
+   "src": "het",
+   "text": "Here. You can have this one back.",
+   "gap": 0.55
+  },
+  {
+   "id": "died",
+   "who": "n",
+   "src": "adrian",
+   "text": "She died with around a hundred million dollars.",
+   "gap": 0.34
+  },
+  {
+   "id": "witch",
+   "who": "n",
+   "src": "adrian",
+   "text": "Wall Street called her a witch.",
+   "gap": 0.42
+  },
+  {
+   "id": "name",
+   "who": "n",
+   "src": "adrian",
+   "text": "Her name was Hetty Green.",
+   "gap": 1.35
+  }
+ ]
+}
