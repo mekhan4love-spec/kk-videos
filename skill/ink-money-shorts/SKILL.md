@@ -67,7 +67,7 @@ Cover: `node story.mjs cover out/cover.jpg`, face + 3–6 big words, all inside 
 
 ## 8. Publish
 `bash <skill>/tools/publish.sh out/<slug>.mp4 <slug>` → RAW_URL. Slug = `inkNN-main-keywords`.
-Buffer org 6b03e37d12564df4efd09834, channel 6b1e9ccace80d47a499c7135: `upload_asset` url → wait for ready (`list_assets`) → `create_post` schedulingType automatic, mode customScheduled, dueAt 18:00 +03:00, assets [{video:{id,metadata:{thumbnailOffset}}}] (ms of the strongest hook frame), metadata.instagram {type:"reel",shouldShareToFeed:true,isAiGenerated:true}. `saveToDraft:true` while kk is still approving (the run prompt says when). Confirm with `get_post`.
+Buffer org 6b03e37d12564df4efd09834, channel 6b1e9ccace80d47a499c7135: `upload_asset` url → wait for ready (`list_assets`) → `create_post` schedulingType automatic, mode customScheduled, dueAt 18:00 +03:00, assets [{video:{id,metadata:{thumbnailOffset}}}] (ms of the strongest hook frame), metadata.instagram {type:"reel",shouldShareToFeed:true,isAiGenerated:true}. `saveToDraft:false`: kk wants Reels scheduled directly (22 Dec 2026), so the quality gate is the only check before a Reel is public. Confirm with `get_post`.
 Caption: line 1 = main keyword + hook (≤125 chars); 2–3 short lines; one question; "Based on a true story. <what is dramatized>."; `Follow @1minfinance007 for 1-minute money stories.`; **max 5 hashtags**, researched that day.
 Add the row to `topics_log.md` (id, date, slot 18:00, title, topic key, length, sources, RAW_URL, Buffer id), save `script.json`, `story.mjs`, `music.py`, `sfx.py` in `<skill>/films/<id>/`, commit and push.
 
