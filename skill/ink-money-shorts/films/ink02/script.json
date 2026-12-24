@@ -1,0 +1,169 @@
+{
+"voices": {
+"adrian": "el/adrian.mp3",
+"exec": "el/exec.mp3"
+},
+"lines": [
+{
+"id": "hook",
+"who": "n",
+"src": "adrian",
+"text": "Remember the lady who sued McDonald's because her coffee was hot?",
+"gap": 0.15
+},
+{
+"id": "wrong",
+"who": "n",
+"src": "adrian",
+"text": "You were told the wrong story.",
+"gap": 0.3
+},
+{
+"id": "city",
+"who": "n",
+"src": "adrian",
+"text": "Albuquerque, 1992. A seventy-nine-year-old grandmother sits in the passenger seat.",
+"gap": 0.15
+},
+{
+"id": "parked",
+"who": "n",
+"src": "adrian",
+"text": "Her grandson has parked, so she can add cream and sugar.",
+"gap": 0.2
+},
+{
+"id": "lid",
+"who": "n",
+"src": "adrian",
+"text": "She holds the cup between her knees,",
+"gap": 0.12
+},
+{
+"id": "lid2",
+"who": "n",
+"src": "adrian",
+"text": "and pulls off the lid.",
+"gap": 0.15
+},
+{
+"id": "spill",
+"who": "n",
+"src": "adrian",
+"text": "The whole cup goes into her lap.",
+"gap": 0.35
+},
+{
+"id": "temp",
+"who": "n",
+"src": "adrian",
+"text": "But this coffee was served at up to one hundred ninety degrees.",
+"cap": "Served at up to 190 degrees",
+"gap": 0.15
+},
+{
+"id": "skin",
+"who": "n",
+"src": "adrian",
+"text": "Hot enough to burn through skin in seconds.",
+"gap": 0.2
+},
+{
+"id": "hosp",
+"who": "n",
+"src": "adrian",
+"text": "Eight days in the hospital. Skin grafts.",
+"gap": 0.3
+},
+{
+"id": "asked",
+"who": "n",
+"src": "adrian",
+"text": "So she asked McDonald's to cover her medical bills.",
+"gap": 0.3
+},
+{
+"id": "offer",
+"who": "n",
+"src": "adrian",
+"text": "They offered... eight hundred dollars.",
+"cap": "They offered $800",
+"gap": 0.42
+},
+{
+"id": "court",
+"who": "n",
+"src": "adrian",
+"text": "So she sued. And in court, McDonald's had to admit it:",
+"gap": 0.2
+},
+{
+"id": "seven",
+"who": "n",
+"src": "adrian",
+"text": "About seven hundred people had already complained of burns from its coffee, in ten years.",
+"cap": "About 700 people | had already complained of burns | in ten years",
+"gap": 0.25
+},
+{
+"id": "exec",
+"who": "b",
+"src": "exec",
+"text": "That's one complaint for every twenty-four million cups!",
+"cap": "One complaint for every | 24 million cups!",
+"gap": 0.35
+},
+{
+"id": "jury",
+"who": "n",
+"src": "adrian",
+"text": "The jury didn't laugh.",
+"gap": 1.25
+},
+{
+"id": "verdict",
+"who": "n",
+"src": "adrian",
+"text": "Two point seven million dollars.",
+"cap": "$2.7 million",
+"gap": 0.25
+},
+{
+"id": "days",
+"who": "n",
+"src": "adrian",
+"text": "About two days of McDonald's coffee sales.",
+"gap": 0.3
+},
+{
+"id": "cut",
+"who": "n",
+"src": "adrian",
+"text": "But the judge cut it to about six hundred forty thousand, and later they settled in secret.",
+"cap": "The judge cut it to about $640,000 | then they settled in secret",
+"gap": 0.35
+},
+{
+"id": "remember",
+"who": "n",
+"src": "adrian",
+"text": "Remember the eight hundred dollars?",
+"cap": "Remember the $800?",
+"gap": 0.25
+},
+{
+"id": "never",
+"who": "n",
+"src": "adrian",
+"text": "If McDonald's had just paid her bills, you'd never have heard her name.",
+"gap": 0.4
+},
+{
+"id": "name",
+"who": "n",
+"src": "adrian",
+"text": "Stella Liebeck.",
+"gap": 0.55
+}
+]
+}

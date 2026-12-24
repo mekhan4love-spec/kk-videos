@@ -8,5 +8,10 @@
 | 2026-12-22 | fin20 | product origin (Bubble Wrap) | 1,251 | 15.8 | 0 | weak hold |
 | 2026-12-22 | fin35 | product origin (wrapping paper) | 195 | 15.1 | 0 | weak hold |
 | 2026-12-22 | old "dating is expensive" | viewer's own life | 1,652 | 32.2 | 31 | most shared |
+| 2026-12-24 | ink01 | person vs system (Hetty Green, ink look) | 1,516 | 33.0 / 70 | 0 | best hold of last 10 (only ~33 h old) |
+| 2026-12-24 | fin32 | love/family in court (Beanie divorce) | 1,917 | 30.9 / 55 | 0 | high hold |
+| 2026-12-24 | fin27 | con woman vs banks (Chadwick) | 1,512 | 30.0 / 62 | 1 | good hold |
+| 2026-12-24 | fin37/fin36/fin33 | marketing trick / nostalgia | 1,368–1,631 | 25.8–27.2 | 0–1 | average |
+| 2026-12-24 | fin35/fin34/fin28 | low reach posts (wrapping paper, Press Your Luck, toilet paper) | 180–240 | 14.6–17.6 | 0 | reach collapsed: likely the first 3 s, not topic |
 
-Rules so far: one person against a system beats product origins. Stories about the viewer's own life get shared.
+Rules so far: one person against a system beats product origins. Stories about the viewer's own life get shared. Shares are near zero on every Dec post: end on a line people want to send to a friend (a myth corrected, a 'you were told wrong' story).
