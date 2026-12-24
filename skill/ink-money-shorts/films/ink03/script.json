@@ -1,0 +1,132 @@
+{
+"voices": {
+"adrian": "el/adrian.mp3",
+"banker": "el/banker.mp3"
+},
+"lines": [
+{
+"id": "hook",
+"who": "n",
+"src": "adrian",
+"text": "A woman who quit school in sixth grade helped inspire a billion-dollar gift.",
+"gap": 0.4
+},
+{
+"id": "miss",
+"who": "n",
+"src": "adrian",
+"text": "Hattiesburg, Mississippi. Her aunt gets sick, so a little girl leaves school to take care of her.",
+"gap": 0.2
+},
+{
+"id": "work",
+"who": "n",
+"src": "adrian",
+"text": "And she takes the only work she can get: washing other people's clothes.",
+"gap": 0.3
+},
+{
+"id": "hands",
+"who": "n",
+"src": "adrian",
+"text": "Boil. Scrub. Hang. Iron. By hand, for seventy-five years.",
+"cap": "Boil. Scrub. Hang. Iron. | By hand, for 75 years.",
+"gap": 0.3
+},
+{
+"id": "paid",
+"who": "n",
+"src": "adrian",
+"text": "She's paid mostly in dollar bills and change.",
+"gap": 0.2
+},
+{
+"id": "save",
+"who": "n",
+"src": "adrian",
+"text": "And she saves it, at the bank.",
+"gap": 0.3
+},
+{
+"id": "cheap",
+"who": "n",
+"src": "adrian",
+"text": "No car. She walks everywhere. Her Bible is held together with tape.",
+"gap": 0.35
+},
+{
+"id": "arth",
+"who": "n",
+"src": "adrian",
+"text": "In her late eighties, arthritis finally stops her hands.",
+"gap": 0.35
+},
+{
+"id": "bank",
+"who": "b",
+"src": "banker",
+"text": "Ma'am... do you know how much you've saved?",
+"gap": 1.3
+},
+{
+"id": "amount",
+"who": "n",
+"src": "adrian",
+"text": "About two hundred eighty thousand dollars.",
+"cap": "About $280,000",
+"gap": 0.5
+},
+{
+"id": "dimes",
+"who": "n",
+"src": "adrian",
+"text": "So she lays ten dimes on a table.",
+"gap": 0.25
+},
+{
+"id": "split",
+"who": "n",
+"src": "adrian",
+"text": "One for her church. Three for her family.",
+"gap": 0.3
+},
+{
+"id": "six",
+"who": "n",
+"src": "adrian",
+"text": "And six, for a university she never attended, so poor kids could go to college.",
+"gap": 0.35
+},
+{
+"id": "gift",
+"who": "n",
+"src": "adrian",
+"text": "One hundred fifty thousand dollars.",
+"cap": "$150,000",
+"gap": 0.5
+},
+{
+"id": "turner",
+"who": "n",
+"src": "adrian",
+"text": "When billionaire Ted Turner pledged one billion dollars to the United Nations, he named her as an inspiration.",
+"cap": "When billionaire Ted Turner | pledged $1 billion | to the United Nations | he named her as an inspiration",
+"gap": 0.45
+},
+{
+"id": "still",
+"who": "n",
+"src": "adrian",
+"text": "And those six dimes are still working. Last year, her scholarship fund passed one million dollars.",
+"cap": "And those six dimes | are still working | Last year her scholarship fund | passed $1 million",
+"gap": 0.5
+},
+{
+"id": "name",
+"who": "n",
+"src": "adrian",
+"text": "Her name was Oseola McCarty.",
+"gap": 0.6
+}
+]
+}
