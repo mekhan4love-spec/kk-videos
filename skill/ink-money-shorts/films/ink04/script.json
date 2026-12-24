@@ -1,0 +1,143 @@
+{
+"voices": {
+"adrian": "el/adrian.mp3",
+"ida": "el/ida.mp3"
+},
+"lines": [
+{
+"id": "hook",
+"who": "n",
+"src": "adrian",
+"text": "She paid about twenty-five dollars into Social Security.",
+"cap": "She paid about $25 | into Social Security.",
+"gap": 0.15
+},
+{
+"id": "took",
+"who": "n",
+"src": "adrian",
+"text": "She took out almost twenty-three thousand.",
+"cap": "She took out | almost $23,000.",
+"gap": 0.35
+},
+{
+"id": "vt",
+"who": "n",
+"src": "adrian",
+"text": "Vermont, 1939. A sixty-five-year-old legal secretary has just retired.",
+"gap": 0.2
+},
+{
+"id": "cool",
+"who": "n",
+"src": "adrian",
+"text": "She'd even gone to the same school as a future president, Calvin Coolidge.",
+"gap": 0.25
+},
+{
+"id": "errand",
+"who": "n",
+"src": "adrian",
+"text": "One day she's in Rutland, running an errand, when she stops at the new Social Security office.",
+"gap": 0.3
+},
+{
+"id": "ida",
+"who": "a",
+"src": "ida",
+"text": "I knew I'd been paying for something called Social Security, and I wanted to ask the people in Rutland about it.",
+"gap": 0.4
+},
+{
+"id": "form",
+"who": "n",
+"src": "adrian",
+"text": "So she fills out a form, and goes home.",
+"gap": 0.3
+},
+{
+"id": "check",
+"who": "n",
+"src": "adrian",
+"text": "January thirty-first, nineteen forty. A check arrives. Twenty-two dollars and fifty-four cents.",
+"cap": "January 31, 1940. | A check arrives. | $22.54",
+"gap": 0.35
+},
+{
+"id": "almost",
+"who": "n",
+"src": "adrian",
+"text": "Almost everything she'd ever paid in. In one month.",
+"gap": 0.3
+},
+{
+"id": "num",
+"who": "n",
+"src": "adrian",
+"text": "Check number: zero-zero, zero-zero-zero, zero-zero-one.",
+"cap": "Check number: | 00-000-001",
+"gap": 0.3
+},
+{
+"id": "first",
+"who": "n",
+"src": "adrian",
+"text": "The first monthly Social Security check in America.",
+"gap": 0.3
+},
+{
+"id": "how",
+"who": "n",
+"src": "adrian",
+"text": "So how long would she keep cashing them?",
+"gap": 0.35
+},
+{
+"id": "ages",
+"who": "n",
+"src": "adrian",
+"text": "Seventy. Eighty. Ninety.",
+"cap": "70. 80. 90.",
+"gap": 1.3
+},
+{
+"id": "hund",
+"who": "n",
+"src": "adrian",
+"text": "Ida May Fuller lived to one hundred.",
+"cap": "Ida May Fuller | lived to 100.",
+"gap": 0.4
+},
+{
+"id": "years",
+"who": "n",
+"src": "adrian",
+"text": "Thirty-five years of checks.",
+"cap": "35 years of checks.",
+"gap": 0.3
+},
+{
+"id": "total",
+"who": "n",
+"src": "adrian",
+"text": "In the end, she collected twenty-two thousand, eight hundred eighty-eight dollars.",
+"cap": "In the end | she collected | $22,888",
+"gap": 0.3
+},
+{
+"id": "times",
+"who": "n",
+"src": "adrian",
+"text": "More than eight hundred times what she paid in.",
+"cap": "More than 800 times | what she paid in.",
+"gap": 0.4
+},
+{
+"id": "fin",
+"who": "n",
+"src": "adrian",
+"text": "Not bad for an errand.",
+"gap": 0.5
+}
+]
+}
