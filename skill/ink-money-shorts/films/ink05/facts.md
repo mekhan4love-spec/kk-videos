@@ -1,0 +1,13 @@
+# ink05 — Edith Macefield facts
+- Seattle (Ballard), 1438 NW 46th St; house built 1900, ~1,050 sq ft — HistoryLink 11092; Wikipedia "Edith Macefield"
+- Born Aug 21 1921 → 84 in spring 2006 — HistoryLink; Wikipedia
+- House appraised ~ $120,000; first offer $750,000; then $1,000,000 + help finding similar home + home health care paid — 99% Invisible "Holdout"; HistoryLink
+- $1M figure "reported" (Wikipedia; Crosscut/Cascade PBS notes an anonymous source disputes it) → caption says "reportedly"
+- Her mother died in the house (Nov 15 1976); she didn't want to move — HistoryLink
+- Five-story commercial project built around the house — Wikipedia; Ballard Blocks (HistoryLink)
+- Barry Martin, project superintendent: "Hi, I'm Barry Martin. I'm going to be building this project around you." — HistoryLink
+- Dropped off business cards; she asked him for a ride to a hair appointment; then all appointments, meals, laundry — 99PI; HistoryLink
+- Her words to Martin: "Change is change. You know that building you are going to build, twenty years from now, they'll tear that down too." — Cascade PBS (Crosscut) 2015
+- Died June 15 2008, age 86, on the couch in her home — HistoryLink; 99PI
+- Will left the house to Barry Martin — HistoryLink; Wikipedia; 99PI
+- (caption only) Martin sold it in 2009 for $310,000 — HistoryLink; Wikipedia

@@ -1,0 +1,142 @@
+{
+ "voices": {
+  "adrian": "el/adrian_f.wav",
+  "barry": "el/barry.mp3",
+  "edith": "el/edith_f.wav"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "n",
+   "src": "adrian",
+   "text": "She said no to a million dollars.",
+   "cap": "She said no to | $1,000,000.",
+   "gap": 0.25
+  },
+  {
+   "id": "mall",
+   "who": "n",
+   "src": "adrian",
+   "text": "So they built a mall around her house.",
+   "gap": 0.4
+  },
+  {
+   "id": "sea",
+   "who": "n",
+   "src": "adrian",
+   "text": "Seattle, 2006. Edith Macefield is eighty-four.",
+   "cap": "Seattle, 2006. | Edith Macefield is 84.",
+   "gap": 0.3
+  },
+  {
+   "id": "dev",
+   "who": "n",
+   "src": "adrian",
+   "text": "Her house is worth about a hundred and twenty thousand.",
+   "cap": "Her house is worth | about $120,000.",
+   "gap": 0.25
+  },
+  {
+   "id": "o750",
+   "who": "n",
+   "src": "adrian",
+   "text": "But they offer seven hundred and fifty thousand. She says no.",
+   "cap": "But they offer $750,000. | She says no.",
+   "gap": 0.35
+  },
+  {
+   "id": "o1m",
+   "who": "n",
+   "src": "adrian",
+   "text": "So they offer a million, help finding a new home, and her care paid for life.",
+   "cap": "So they offer $1,000,000, | help finding a new home, | and her care paid for life.",
+   "gap": 0.3
+  },
+  {
+   "id": "no",
+   "who": "n",
+   "src": "adrian",
+   "text": "Still no. Her mother died in that house. She doesn't want to move.",
+   "gap": 0.3
+  },
+  {
+   "id": "walls",
+   "who": "n",
+   "src": "adrian",
+   "text": "So the concrete goes up. Five stories, right against her walls.",
+   "gap": 0.35
+  },
+  {
+   "id": "knock",
+   "who": "n",
+   "src": "adrian",
+   "text": "But the man in charge of building it knocks on her door.",
+   "gap": 0.3
+  },
+  {
+   "id": "barry",
+   "who": "b",
+   "src": "barry",
+   "text": "Hi, I'm Barry Martin. I'm going to be building this project around you.",
+   "gap": 0.35
+  },
+  {
+   "id": "card",
+   "who": "n",
+   "src": "adrian",
+   "text": "He leaves his card. Then one day, his phone rings. She needs a ride to the hairdresser.",
+   "gap": 0.3
+  },
+  {
+   "id": "drive",
+   "who": "n",
+   "src": "adrian",
+   "text": "So he drives her. Then to the doctor. Soon he's cooking her dinner and doing her laundry.",
+   "gap": 0.35
+  },
+  {
+   "id": "edith",
+   "who": "a",
+   "src": "edith",
+   "text": "That building you're going to build? Twenty years from now, they'll tear that down too.",
+   "gap": 0.6
+  },
+  {
+   "id": "die",
+   "who": "n",
+   "src": "adrian",
+   "text": "June 2008. Edith dies at eighty-six, on the couch, in the house she never sold.",
+   "cap": "June 2008. | Edith dies at 86, | on the couch, | in the house she never sold.",
+   "gap": 0.5
+  },
+  {
+   "id": "will",
+   "who": "n",
+   "src": "adrian",
+   "text": "Then they read her will.",
+   "gap": 1.3
+  },
+  {
+   "id": "left",
+   "who": "n",
+   "src": "adrian",
+   "text": "She left the house to Barry.",
+   "gap": 0.35
+  },
+  {
+   "id": "man",
+   "who": "n",
+   "src": "adrian",
+   "text": "The man paid to build around her.",
+   "gap": 0.7
+  },
+  {
+   "id": "fin",
+   "who": "n",
+   "src": "adrian",
+   "text": "She wouldn't sell it for a million dollars. She gave it to a friend.",
+   "cap": "She wouldn't sell it | for $1,000,000. | She gave it to a friend.",
+   "gap": 0.6
+  }
+ ]
+}
