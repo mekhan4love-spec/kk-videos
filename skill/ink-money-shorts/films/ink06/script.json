@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "adrian": "el/adrian.mp3",
+  "butler": "el/butler.mp3",
+  "ann": "el/ann.mp3"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "n",
+   "src": "adrian",
+   "text": "She made the most famous wedding dress in America.",
+   "gap": 0.25
+  },
+  {
+   "id": "door",
+   "who": "n",
+   "src": "adrian",
+   "text": "So why did they send her to the back door?",
+   "gap": 0.3
+  },
+  {
+   "id": "nyc",
+   "who": "n",
+   "src": "adrian",
+   "text": "New York, 1953. Ann Lowe sews gowns for America's richest families.",
+   "gap": 0.2,
+   "cap": "New York, 1953. | Ann Lowe sews gowns | for America's richest families."
+  },
+  {
+   "id": "secret",
+   "who": "n",
+   "src": "adrian",
+   "text": "Society's best-kept secret. Because she's a bargain.",
+   "gap": 0.25
+  },
+  {
+   "id": "order",
+   "who": "n",
+   "src": "adrian",
+   "text": "Then comes the order of her life: a senator's wedding in Newport. The bride, and every bridesmaid.",
+   "gap": 0.2,
+   "cap": "Then comes the order of her life: | a senator's wedding in Newport. | The bride, and every bridesmaid."
+  },
+  {
+   "id": "silk",
+   "who": "n",
+   "src": "adrian",
+   "text": "Fifty yards of ivory silk. Eight weeks of work.",
+   "gap": 0.25,
+   "cap": "50 yards of ivory silk. | 8 weeks of work."
+  },
+  {
+   "id": "pipe",
+   "who": "n",
+   "src": "adrian",
+   "text": "But ten days before the wedding, a water pipe bursts in her workroom.",
+   "gap": 0.3,
+   "cap": "But 10 days before the wedding, | a water pipe bursts | in her workroom."
+  },
+  {
+   "id": "ruin",
+   "who": "n",
+   "src": "adrian",
+   "text": "Ten dresses, soaked. Including the bride's.",
+   "gap": 0.3,
+   "cap": "10 dresses, soaked. | Including the bride's."
+  },
+  {
+   "id": "tell",
+   "who": "n",
+   "src": "adrian",
+   "text": "She never tells the family.",
+   "gap": 0.3
+  },
+  {
+   "id": "sew",
+   "who": "n",
+   "src": "adrian",
+   "text": "So she buys new silk with her own money, hires more hands, and sews it all again. In ten days.",
+   "gap": 0.25,
+   "cap": "So she buys new silk | with her own money, | hires more hands, | and sews it all again. | In 10 days."
+  },
+  {
+   "id": "mansion",
+   "who": "n",
+   "src": "adrian",
+   "text": "Then she brings the dresses to the mansion.",
+   "gap": 0.3
+  },
+  {
+   "id": "butler",
+   "who": "b",
+   "src": "butler",
+   "text": "Deliveries go to the service entrance.",
+   "gap": 0.35
+  },
+  {
+   "id": "ann",
+   "who": "a",
+   "src": "ann",
+   "text": "If you want these dresses... I'm coming in the front door.",
+   "gap": 0.4,
+   "cap": "If you want these dresses... | I'm coming in the front door.",
+   "pause": 0.55
+  },
+  {
+   "id": "does",
+   "who": "n",
+   "src": "adrian",
+   "text": "And she does.",
+   "gap": 0.35
+  },
+  {
+   "id": "wed",
+   "who": "n",
+   "src": "adrian",
+   "text": "The wedding is perfect.",
+   "gap": 0.3
+  },
+  {
+   "id": "hope",
+   "who": "n",
+   "src": "adrian",
+   "text": "She hoped to make seven hundred dollars.",
+   "gap": 1.25,
+   "cap": "She hoped to make $700."
+  },
+  {
+   "id": "lost",
+   "who": "n",
+   "src": "adrian",
+   "text": "She lost two thousand two hundred.",
+   "gap": 0.5,
+   "cap": "She lost $2,200."
+  },
+  {
+   "id": "paper",
+   "who": "n",
+   "src": "adrian",
+   "text": "And almost no newspaper printed her name.",
+   "gap": 0.4
+  },
+  {
+   "id": "reveal",
+   "who": "n",
+   "src": "adrian",
+   "text": "The bride was Jacqueline Kennedy.",
+   "gap": 0.55
+  },
+  {
+   "id": "fin",
+   "who": "n",
+   "src": "adrian",
+   "text": "The dress came in through the front door. So did she.",
+   "gap": 0.5,
+   "cap": "The dress came in | through the front door. | So did she."
+  }
+ ]
+}

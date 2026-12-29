@@ -1,0 +1,12 @@
+# ink06 — Ann Lowe facts
+- Ann Lowe (c.1898–1981), born Clayton, Alabama; Black couturier for society families; NYC studio on Lexington Ave — NMAAHC "Ann Lowe"; Wikipedia "Ann Lowe"; FIT Fashion History
+- "Society's best-kept secret... because she was a bargain" (Judith Thurman) — CBS Boston 2023; Met essay (clients talked her out of charging, often no profit)
+- 1953: Janet Auchincloss hired her for the bride's gown + bridal party for the wedding to Senator John F. Kennedy, Newport RI, Sept 12 1953 — Met; Wikipedia; FIT
+- 15 dresses; 50 yards of ivory silk taffeta; original work took ~8 weeks — FIT; Wikipedia "Wedding dress of Jacqueline Bouvier"
+- ~10 days before the wedding a water pipe burst in her workroom, ruining 10 of the 15 dresses including the bride's — FIT; NMAAHC; CBS; Met
+- She never told the family; paid for new fabric and extra seamstresses herself; remade in ~10 days (Wikipedia says 8) — Met; NMAAHC; UDaily 2023; AOL/Smithsonian
+- Expected $700 profit, lost $2,200 — Wikipedia (cite) ; NMAAHC ($2,200); UDaily ($2,200)
+- At Hammersmith Farm staff told her to use the service entrance; she refused / said she'd take the dresses back; went in the front — CBS (Elizabeth Way, FIT); UDaily quote "If you want the dresses, this is the door I am coming in"; FIT; AOL (Smithsonian)
+- Press: almost no paper named her (only Nina Hyde, Washington Post) — FIT; Wikipedia
+- Dress now at JFK Presidential Library — FIT; UDaily
+- Dramatized: butler's line; Ann's line is paraphrase of reported words

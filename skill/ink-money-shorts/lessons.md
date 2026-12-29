@@ -18,6 +18,12 @@
 | 2026-12-28 | ink02 | person vs company (hot coffee lawsuit) | 308 | 24.7 / 70 | 0 | reach collapsed |
 | 2026-12-28 | ink03 | quiet saver gives fortune (Oseola McCarty) | 271 | 19.3 / 70 | 0 | reach collapsed, weakest hold of ink films |
 
+| 2026-12-29 | ink05 | person vs system, viewer's life (Edith Macefield, said no to $1M) | 1,614 | 26.6 / 70 (only ~15 h old) | 0 | reach normal, 51 likes = best like count of ink films |
+| 2026-12-29 | ink04 | (update) first Social Security check | 1,720 | 29.5 / 70 | 0 | holding steady |
+| 2026-12-29 | ink02 / ink03 | (update) hot coffee / Oseola | 314 / 279 | 24.8 / 19.0 | 0 | reach never recovered |
+
 Rules so far: one person against a system beats product origins. Stories about the viewer's own life get shared. Shares are near zero on every Dec post: end on a line people want to send to a friend (a myth corrected, a 'you were told wrong' story).
 
 2026-12-28: shares are still 0 on all ink films. Two of four ink films got under 320 views: the first 3 s matter more than topic. Quiet 'saver/giver' stories (Oseola) hold worst; open on a hard money number with a conflict (a refusal, a fight) and a picture already moving.
+
+2026-12-29: ink04 and ink05 (both open on a hard number + a refusal/conflict) got normal reach (~1,600-1,700); shares still 0 everywhere. ink06 tries a 'you were never told her name' payoff + 'send to the friend who undercharges' to push shares, and a conflict question in the first 3 s ("So why did they send her to the back door?").
