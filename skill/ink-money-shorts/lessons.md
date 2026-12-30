@@ -27,3 +27,8 @@ Rules so far: one person against a system beats product origins. Stories about t
 2026-12-28: shares are still 0 on all ink films. Two of four ink films got under 320 views: the first 3 s matter more than topic. Quiet 'saver/giver' stories (Oseola) hold worst; open on a hard money number with a conflict (a refusal, a fight) and a picture already moving.
 
 2026-12-29: ink04 and ink05 (both open on a hard number + a refusal/conflict) got normal reach (~1,600-1,700); shares still 0 everywhere. ink06 tries a 'you were never told her name' payoff + 'send to the friend who undercharges' to push shares, and a conflict question in the first 3 s ("So why did they send her to the back door?").
+| 2026-12-30 | ink06 | person vs system, hidden name (Ann Lowe) | 589 | 23.8 / 70 (only ~15 h old) | 1 | first share on an ink film; reach low so far |
+| 2026-12-30 | ink05 | (update) Edith Macefield | 1,648 | 26.6 / 70 | 0 | 2 saves |
+| 2026-12-30 | ink04 | (update) first Social Security check | 1,727 | 29.4 / 70 | 0 | still best ink hold after Hetty |
+
+2026-12-30: reach alternates ~1,600 / ~300-600 between ink films; the ~1,600 ones open on a big dollar number already on screen in frame 1. ink07 (Babe Ruth salary holdout) puts "$75,000" + the contract on screen at frame 0, ties to salary/raises (viewer's life) and ends with "send to the friend who's scared to ask for a raise".

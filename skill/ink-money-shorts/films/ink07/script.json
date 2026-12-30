@@ -1,0 +1,156 @@
+{
+ "voices": {
+  "adrian": "el/adrian.mp3",
+  "rupp": "el/rupp.mp3",
+  "ruth": "el/ruth.mp3"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "n",
+   "src": "adrian",
+   "text": "His boss offered him the same pay as the President.",
+   "gap": 0.15,
+   "pause": 0.2
+  },
+  {
+   "id": "no",
+   "who": "n",
+   "src": "adrian",
+   "text": "He said no.",
+   "gap": 0.3,
+   "pause": 0.2
+  },
+  {
+   "id": "nyc",
+   "who": "n",
+   "src": "adrian",
+   "text": "New York, January 1930. The stock market has just crashed. Men stand in bread lines for soup.",
+   "cap": "New York, January 1930. | The stock market has just crashed. | Men stand in bread lines for soup.",
+   "gap": 0.2,
+   "pause": 0.2
+  },
+  {
+   "id": "brew",
+   "who": "n",
+   "src": "adrian",
+   "text": "But inside a brewery uptown, Babe Ruth wants a raise.",
+   "gap": 0.2,
+   "pause": 0.2
+  },
+  {
+   "id": "ask",
+   "who": "n",
+   "src": "adrian",
+   "text": "Last year he made seventy thousand dollars. He asks for eighty-five.",
+   "cap": "Last year he made $70,000. | He asks for $85,000.",
+   "gap": 0.2,
+   "pause": 0.2
+  },
+  {
+   "id": "rupp",
+   "who": "b",
+   "src": "rupp",
+   "text": "Seventy-five thousand. Not one dollar more.",
+   "cap": "$75,000. | Not one dollar more.",
+   "gap": 0.25
+  },
+  {
+   "id": "plant",
+   "who": "n",
+   "src": "adrian",
+   "text": "Seventy-five thousand. Exactly what the President earns. Remember that number.",
+   "cap": "$75,000. | Exactly what the President earns. | Remember that number.",
+   "gap": 0.3,
+   "pause": 0.2
+  },
+  {
+   "id": "walk",
+   "who": "n",
+   "src": "adrian",
+   "text": "So Babe takes his wife, Claire, walks out, and goes to Florida.",
+   "cap": "So Babe takes his wife, Claire, | walks out, | and goes to Florida.",
+   "gap": 0.15,
+   "pause": 0.2
+  },
+  {
+   "id": "train",
+   "who": "n",
+   "src": "adrian",
+   "text": "Spring training starts. He hits balls in the sun, with no contract.",
+   "gap": 0.2,
+   "pause": 0.2
+  },
+  {
+   "id": "press",
+   "who": "n",
+   "src": "adrian",
+   "text": "A sportswriter warns him: people are hungry. This looks terrible.",
+   "cap": "A sportswriter warns him: | people are hungry. | This looks terrible.",
+   "gap": 0.2,
+   "pause": 0.2
+  },
+  {
+   "id": "know",
+   "who": "n",
+   "src": "adrian",
+   "text": "But Babe knows one thing. Last season he hit forty-six home runs. People pay to see him.",
+   "cap": "But Babe knows one thing. | Last season he hit 46 home runs. | People pay to see him.",
+   "gap": 0.2,
+   "pause": 0.2
+  },
+  {
+   "id": "come",
+   "who": "n",
+   "src": "adrian",
+   "text": "So the boss comes to Florida himself.",
+   "gap": 0.2,
+   "pause": 0.2
+  },
+  {
+   "id": "hotel",
+   "who": "n",
+   "src": "adrian",
+   "text": "One hotel room. Ten minutes.",
+   "cap": "One hotel room. | 10 minutes.",
+   "gap": 1.25,
+   "pause": 0.2
+  },
+  {
+   "id": "reveal",
+   "who": "n",
+   "src": "adrian",
+   "text": "Eighty thousand dollars a year. The biggest contract baseball had ever seen.",
+   "cap": "$80,000 a year. | The biggest contract | baseball had ever seen.",
+   "gap": 0.3,
+   "pause": 0.2
+  },
+  {
+   "id": "more",
+   "who": "n",
+   "src": "adrian",
+   "text": "Then a reporter says it: that's more than the President makes.",
+   "cap": "Then a reporter says it: | that's more than the President makes.",
+   "gap": 0.3,
+   "pause": 0.2
+  },
+  {
+   "id": "ruth",
+   "who": "a",
+   "src": "ruth",
+   "text": "Why not? I had a better year than he did.",
+   "cap": "Why not? | I had a better year than he did.",
+   "gap": 0.4,
+   "pause": 0.45
+  },
+  {
+   "id": "fin",
+   "who": "n",
+   "src": "adrian",
+   "text": "He said no to the President's pay. And walked out with more.",
+   "cap": "He said no to the President's pay. | And walked out with more.",
+   "gap": 0.3,
+   "pause": 0.2
+  }
+ ]
+}
