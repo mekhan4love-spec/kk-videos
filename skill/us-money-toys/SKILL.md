@@ -33,7 +33,7 @@ Hard dollar number + unfair moment already moving in frame 0 (with its caption);
 Character lines may be spoken by the narrator while the character's speech bubble (`bubble()`) shows the words: this saved the whole budget on us01.
 
 ## 3. Voice (ElevenLabs eleven_v4, one take, generations_count 1)
-Narrator Adrian `eQ3CIG9xw3bKocVQVkg2`, loan officer Callum `N2lVS1w4EtoT3dr4eOWO`, Jake Toni `1SqpcpYtkf66sVj4eNEv`. Cost 0.5 credit per character (confirmed 31 Dec: 558 chars = 279 credits). `account_get_usage` first; daily share = credits left / days to reset. Count characters in Python before generating; `estimate_only` is free.
+Narrator Adrian `eQ3CIG9xw3bKocVQVkg2`, loan officer Callum `N2lVS1w4EtoT3dr4eOWO`, Jake Toni `1SqpcpYtkf66sVj4eNEv`. Cost 1 credit per character (confirmed 1 Jan 2027: 557 chars = 557 credits; the estimate_only figure is the real charge). `account_get_usage` first; daily share = credits left / days to reset. Count characters in Python before generating; `estimate_only` is free.
 Download from `content_url` (elevenlabsusercontent.com works; storage.googleapis.com is blocked), `ffmpeg -ac 1 -ar 48000 vo/n.wav`, `python3 hear.py whose/vo/n.wav` and compare every word.
 
 ## 4-5. Timeline and film
