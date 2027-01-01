@@ -62,3 +62,44 @@ def check(key,amount,memo,payee='LOAN SERVICER',w=900,h=400):
         for y in (172,325): L.put(np.ones((3,w-80),np.float32),40,y,(120,130,130))
         FL[k]=L
     return FL[k]
+# ---- holiday + credit card props (added 1 Jan 2027 for us02)
+def xtree(m,x,z,s=1.,own=REAL,lit=1.):
+    """a Christmas tree with ornaments, lights and a star. about 6.5*s high"""
+    o=m.own;m.own=own; G=(.07,.30,.12) if own==REAL else (.55,.58,.52)
+    m.cyl(ID,(x,G0_,z),.28*s,.9*s,(.35,.20,.10),1,14); m.cyl(ID,(x,G0_,z),1.0*s,.35*s,(.75,.10,.10) if own==REAL else (.6,.6,.58),1,24)  # trunk + tree skirt
+    for i,(y0,h,r) in enumerate(((.6,2.2,2.2),(1.9,2.0,1.75),(3.1,1.8,1.3),(4.2,1.7,.85))):
+        m.lathe(TM(p=(x,G0_+y0*s,z)),[0,.02,.25,h],[.02,r*s,r*s*.92,.04],G,1,1.,30)
+    rng=np.random.default_rng(7); cols=((.85,.08,.08),(.95,.72,.15),(.15,.35,.85),(.90,.90,.92))
+    for k in range(34):
+        y=.9+rng.random()*4.6; R=(2.15-(y-.6)*.40)*s; a=rng.random()*2*np.pi
+        if R<.2: continue
+        p=(x+R*np.sin(a)*.93,G0_+y*s,z+R*np.cos(a)*.93); c=cols[k%4] if own==REAL else (.62,.62,.60)
+        m.ell(ID,p,(.17*s,.17*s,.17*s),c,6 if own==REAL else 1,0,12,8)
+    for k in range(60):
+        u=k/60; y=.8+u*5.0; R=(2.2-(y-.6)*.40)*s; a=u*2*np.pi*5.5
+        if R<.15: continue
+        c=((1.,.85,.40),(1.,.35,.25),(.45,.75,1.),(.55,1.,.55))[k%4] if own==REAL else (.75,.75,.72)
+        m.ell(ID,(x+R*np.sin(a),G0_+y*s,z+R*np.cos(a)),(.07*s,.07*s,.07*s),c,3 if (own==REAL and lit) else 1,0,8,6)
+    m.tube(ID,[(x+.42*s*np.sin(b),G0_+6.35*s+.42*s*np.cos(b),z) for b in np.linspace(0,2*np.pi,11)],.08*s,GOLD if own==REAL else (.7,.7,.68),6 if own==REAL else 1,0,8)
+    m.ell(ID,(x,G0_+6.35*s,z),(.26*s,.26*s,.08*s),(1.,.80,.25) if own==REAL else (.7,.7,.68),3 if own==REAL else 1,0,12,8)
+    m.own=o
+def gift(m,x,z,w=.8,h=.7,d=.7,col=(.85,.1,.1),rib=(.95,.85,.3),own=REAL,yaw=0.,y=None):
+    o=m.own;m.own=own; M=TM(Ry(yaw),(x,G0_ if y is None else y,z))
+    if own!=REAL: col=tuple(.52+.12*np.array(col)); rib=(.40,.42,.40)
+    m.rbox(M,(0,h,0),(w,h,d),.05,col,1); m.box(M,(0,h,0),(w*1.01,h*1.01,.11),rib,1); m.box(M,(0,h,0),(.11,h*1.01,d*1.01),rib,1)
+    for sg in (-1,1): m.ell(M@TM(Rz(sg*.6)),(sg*.18,2*h+.10+abs(sg)*0,0),(.22,.12,.10),rib,1,0,12,8)
+    m.own=o
+def ccard(m,M,own=REAL,col=(.10,.20,.45)):
+    """an invented credit card lying in the xz plane of M, 3.4 x 2.15"""
+    o=m.own;m.own=own; m.rbox(M,(0,.03,0),(1.70,.03,1.07),.025,col,2); m.rbox(M,(-.95,.065,-.15),(.26,.01,.20),.01,(.90,.72,.30),6)
+    for i in range(4): m.box(M,(-.70+i*.45,.065,.45),(.17,.006,.05),(.85,.85,.88),1)
+    m.own=o
+def lights(m,M,x0,x1,y,z,own=REAL,n=None):
+    o=m.own;m.own=own; n=n or int((x1-x0)*2.2)
+    for i in range(n):
+        xx=x0+(x1-x0)*i/(n-1); c=((1.,.3,.2),(1.,.85,.35),(.4,.7,1.),(.5,1.,.5))[i%4]; m.ell(M,(xx,y-.12*np.sin(np.pi*((i%5)/4)),z),(.09,.12,.09),c,3,0,8,6)
+    m.own=o
+def wreath(m,M,own=REAL):
+    o=m.own;m.own=own; a=np.linspace(0,2*np.pi,25); m.tube(M,[(.42*np.sin(b),.42*np.cos(b),0) for b in a],.13,(.06,.30,.10),1,0,10,False)
+    for sg in (-1,1): m.ell(M@TM(Rz(sg*.5)),(sg*.13,-.42,.12),(.16,.09,.06),(.80,.06,.06),1,0,10,8)
+    m.own=o
