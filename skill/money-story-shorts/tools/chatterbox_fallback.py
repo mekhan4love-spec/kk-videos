@@ -37,8 +37,8 @@ for i, t in enumerate(lines):
         w = m.generate(t, audio_prompt_path=REF, exaggeration=0.7, cfg_weight=0.3).squeeze(0).numpy()
         nz = np.where(np.abs(w) > 0.005)[0]
         w = w[max(0, nz[0] - 1200): nz[-1] + 800]
-        sf.write("/tmp/_chk.wav", w, m.sr)
-        heard = " ".join(s.text for s in asr.transcribe("/tmp/_chk.wav", language="en")[0])
+        w16 = np.interp(np.arange(0, len(w), m.sr / 16000), np.arange(len(w)), w).astype(np.float32)  # numpy in: avoids the av decoder
+        heard = " ".join(s.text for s in asr.transcribe(w16, language="en")[0])
         want = [x for x in norm(t) if not x.isdigit() and x not in NUMWORDS]
         got = norm(heard)
         ok = all(x in got for x in want) and len(got) <= len(norm(t)) + 3 and len(w) / m.sr < 0.075 * len(t) + 0.8

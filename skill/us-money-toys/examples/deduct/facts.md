@@ -1,0 +1,9 @@
+# us03 facts: health insurance deductible reset (checked 2 Jan 2027)
+- Average annual deductible, single coverage, workers in job-based plans who have a deductible: **$1,955** in 2026 (up from $1,886 in 2025). KFF 2026 Employer Health Benefits Survey, news release 22 Oct 2026: https://www.kff.org/private-insurance/workers-now-pay-7471-on-average-annually-for-family-health-coverage-up-9-or-621-from-2025-benchmark-employer-health-benefits-survey-finds/
+- Deductible = what you pay for covered services before the plan starts to pay; many plans pay for some services (e.g. a checkup) before the deductible. HealthCare.gov glossary: https://www.healthcare.gov/glossary/deductible/
+- Coinsurance = your % share (e.g. 20%) after the deductible; before the deductible you pay the full allowed amount. HealthCare.gov glossary: https://www.healthcare.gov/glossary/co-insurance/
+- Individual plans (inside or outside the Marketplace) run on a benefit year that starts Jan 1 and ends Dec 31. HealthCare.gov: https://www.healthcare.gov/glossary/benefit-year
+- Job-based plans: the 12-month plan year may not match the calendar year; check plan documents. HealthCare.gov: https://www.healthcare.gov/glossary/plan-year/  -> on screen: "IF YOUR PLAN YEAR STARTS JAN 1" and end card "Plans and plan years differ".
+- Preventive services are generally covered at no cost in-network, in most cases even if you haven't met your deductible. HealthCare.gov: https://www.healthcare.gov/coverage/preventive-care-benefits/ -> on screen "Most plans. Check yours."
+- Sums (sums.py): deductible 1,955; Jan ER bill 1,200 (example, insurer's price) -> Jake pays 1,200, 755 left. June bill 2,000 -> 755 deductible + 20% of 1,245 = 249 -> Jake 1,004, plan 996. Year: Jake 2,204 of 3,200.
+- Bills are labelled EXAMPLE BILL; no real hospital, insurer or brand.

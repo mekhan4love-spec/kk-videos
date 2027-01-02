@@ -103,3 +103,48 @@ def wreath(m,M,own=REAL):
     o=m.own;m.own=own; a=np.linspace(0,2*np.pi,25); m.tube(M,[(.42*np.sin(b),.42*np.cos(b),0) for b in a],.13,(.06,.30,.10),1,0,10,False)
     for sg in (-1,1): m.ell(M@TM(Rz(sg*.5)),(sg*.13,-.42,.12),(.16,.09,.06),(.80,.06,.06),1,0,10,8)
     m.own=o
+# ---- health insurance props (added 2 Jan 2027 for us03)
+def hoop(m,x,z,own=REAL,yaw=0.):
+    """driveway basketball hoop on a black pole; rim faces +z. rim at about y 7.1"""
+    o=m.own;m.own=own; M=TM(Ry(yaw),(x,0,z))
+    m.box(M,(0,-.05,0),(.5,.05,.5),(.2,.2,.2),1); m.cyl(M,(0,0,0),.14,6.6,(.08,.08,.09),6,14); m.tube(M,[(0,6.5,0),(0,6.9,.55)],.11,(.08,.08,.09),6,0,10)
+    m.rbox(M,(0,7.6,.75),(1.6,1.05,.06),.04,(.96,.96,.96),2); m.box(M,(0,7.35,.82),(.55,.42,.012),(.85,.15,.10),1); m.box(M,(0,7.35,.83),(.47,.34,.012),(.96,.96,.96),1)
+    a=np.linspace(0,2*np.pi,25); m.tube(M,[(.42*np.sin(b),7.05,1.30+.42*np.cos(b)) for b in a],.035,(.90,.30,.06),6,0,8,False)
+    for i in range(12): b=i*np.pi/6; m.tube(M,[(.42*np.sin(b),7.05,1.30+.42*np.cos(b)),(.26*np.sin(b+.3),6.35,1.30+.26*np.cos(b+.3))],.012,(.97,.97,.97),1,0,5)
+    m.own=o
+def ball(m,p,own=REAL,r=.42):
+    o=m.own;m.own=own; m.ell(ID,p,(r,r,r),(.90,.42,.10),1,0,20,14)
+    for M in (TM(p=p),TM(Rx(np.pi/2),p),TM(Rz(np.pi/2),p)): m.tube(M,[(r*1.01*np.sin(b),0,r*1.01*np.cos(b)) for b in np.linspace(0,2*np.pi,25)],.018,(.10,.06,.04),1,0,6,False)
+    m.own=o
+def gauge(m,x,z,k,k2=0.,H=7.,r=.62,tot=1955.):
+    """the deductible meter: a glass tube on a white board. k dollars of your coins (colour), k2 dollars of the plan's (grey) on top"""
+    o=m.own;m.own=REAL; m.rbox(ID,(x,G0_+H*.5+.35,z-.9),(1.25,H*.5+.75,.08),.06,(.96,.96,.94),0)
+    for i in range(11): y=G0_+.35+H*i/10; m.box(ID,(x-.95,y,z-.8),(.22 if i%5==0 else .12,.025,.02),(.25,.3,.3),1)
+    m.cyl(ID,(x,G0_,z),r+.18,.35,(.35,.38,.40),6,24); m.cyl(ID,(x,G0_+H+.35,z),r+.14,.2,(.35,.38,.40),6,24)
+    for i in range(8): m.tube(ID,[((r+.02)*np.sin(b),G0_+.35+i*H/7,(r+.02)*np.cos(b)) for b in np.linspace(0,2*np.pi,25)] if 0 else [(x+(r+.02)*np.sin(b),G0_+.35+i*H/7,z+(r+.02)*np.cos(b)) for b in np.linspace(0,2*np.pi,25)],.018,(.80,.88,.92),5,0,6,False)
+    for sx in (-1,1): m.box(ID,(x+sx*(r+.02),G0_+.35+H/2,z),(.02,H/2,.02),(.80,.88,.92),5)
+    h1=H*min(k,tot)/tot; h2=H*min(k2,tot)/tot
+    if h1>.01: m.cyl(ID,(x,G0_+.35,z),r*.92,h1,CG,6,26)
+    if h2>.01: m.own=INK; m.cyl(ID,(x,G0_+.35+h1,z),r*.92,h2,(.6,.58,.5),1,26)
+    m.own=o
+def hospital(m,M,own=REAL):
+    """a small emergency department: white walls, glass doors, canopy. front faces +z, 16 wide"""
+    o=m.own;m.own=own; W_=(.93,.93,.91)
+    m.box(M,(0,3.0,-1),(8.,3.0,3.),W_,0); m.box(M,(0,6.1,-1),(8.2,.15,3.2),(.55,.58,.62),1)
+    for i in range(5): m.box(M,(-6+i*3,4.6,2.02),(1.0,.8,.04),(.45,.62,.78),2)
+    m.box(M,(0,1.45,2.02),(1.7,1.4,.05),(.40,.58,.72),2); m.box(M,(0,1.45,2.06),(.03,1.4,.02),(.7,.7,.72),6)
+    m.box(M,(0,3.05,3.4),(3.0,.14,1.6),(.85,.86,.88),1)
+    for sx in (-2.7,2.7): m.cyl(M,(sx,0,4.7),.12,3.0,(.75,.76,.78),6,12)
+    m.rbox(M,(5.5,7.2,-1),(.95,.95,.12),.15,(.10,.30,.70),1); [m.box(M,(5.5+sx*.33,7.2,-.86),(.11,.6,.02),(1,1,1),3) for sx in (-1,1)]; m.box(M,(5.5,7.2,-.86),(.33,.1,.02),(1,1,1),3)
+    m.own=o
+def exam_table(m,x,z,own=REAL):
+    o=m.own;m.own=own; m.rbox(ID,(x,1.0,z),(1.5,.9,.7),.06,(.80,.78,.74),1); m.rbox(ID,(x,2.05,z),(1.6,.16,.75),.12,(.18,.30,.42),1); m.box(ID,(x,2.23,z),(1.25,.02,.55),(.97,.97,.96),0); m.rbox(TM(Rz(.35),(x-1.55,2.5,z)),(0,0,0),(.55,.14,.75),.1,(.18,.30,.42),1); m.own=o
+def confetti(m,t,x0,x1,z0,z1,top=11.,n=70,seed=3,t0=0.):
+    rng=np.random.default_rng(seed); cols=((.95,.20,.25),(1.,.80,.15),(.20,.55,.95),(.30,.85,.45),(.85,.35,.90))
+    for i in range(n):
+        x=rng.uniform(x0,x1); z=rng.uniform(z0,z1); v=rng.uniform(1.5,2.6); y=top-((t-t0)*v+rng.uniform(0,top))%top
+        m.own=REAL; m.box(TM(Ry(t*3+i)@Rx(t*5+i),(x+.3*np.sin(t*2+i),y,z)),(0,0,0),(.13,.02,.08),cols[i%5],1)
+def brace(m,J,k='R',own=REAL):
+    o=m.own;m.own=own; m.cyl(J['foot'+k]@TM(p=(0,-.02,0)),(0,-.05,0),.10,.2,(.95,.95,.95),1,14); m.own=o
+def hat(m,J,col=(.95,.75,.15)):
+    m.own=REAL; m.lathe(J['head']@TM(Rz(.2),(0,.40,0)),[0,.02,.34],[.13,.13,.005],col,6,1.,18); m.ell(J['head']@TM(Rz(.2),(0,.74,0)),(0,0,0),(.045,.045,.045),(1,1,1),1); m.own=PX

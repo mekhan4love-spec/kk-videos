@@ -19,6 +19,7 @@ The scheduled task's own prompt always wins over this file. Read `lessons.md` he
 - `house.py`: doll's house 16 x 25 with the front cut away. Bathroom (tub + shower curtain, vanity + mirror, low toilet, small floor tiles), bedroom (high bed, headboard, two nightstands with lamps, dresser, carpet), kitchen (white shaker cabinets, quartz top, range + hood, dishwasher, double-door fridge, island + stools, coffee maker, sink under a window), living room (gray sectional, stone fireplace + mantel + TV, oak planks, rug, floor lamp), six-panel front door, white sash windows, US duplex outlets.
 - `e.c` floors (material 20) per room: bath tile, kitchen porcelain, bedroom carpet, living-room oak planks. Ink colours are green / slate / olive (US engraving), not purple.
 - Ownership order of floor tiles (`base._order`): bathroom 50 (toilet corner first), kitchen 72, bedroom 110, living room 168 = 400. `owned=23` leaves half the bathroom.
+- `usets.py` health props (us03): `hoop()`, `ball()`, `gauge()` meter, `hospital()`, `exam_table()`, `confetti()`, `brace()`, `hat()`; doctor `drb` in chars.
 - `usets.py`: `suburb()` (lap siding, shingle roof, porch with columns + railing, black shutters, attached garage, chimney), `yard()` (lawn, sidewalk, asphalt street with yellow centre line, driveway), `mailbox()`, `suv()`, `check()` (invented personal check), plus `sign()`/`decal()` from kit for lettering (SOLD sign, statements).
 - Money: `ov.usd()` ($320,000; `inr` is an alias that now prints dollars), `chars.rupee()` now draws a dollar sign (alias `dollar`).
 - `snd.py`: kick, snare, finger snaps, hats, e-piano chords (`marim`), clean guitar pluck (`pluck`), synth bass, tuba "wah wah". `groove()` is light funk-pop. No tabla, tumbi, shehnai.
@@ -33,7 +34,7 @@ Hard dollar number + unfair moment already moving in frame 0 (with its caption);
 Character lines may be spoken by the narrator while the character's speech bubble (`bubble()`) shows the words: this saved the whole budget on us01.
 
 ## 3. Voice (ElevenLabs eleven_v4, one take, generations_count 1)
-Narrator Adrian `eQ3CIG9xw3bKocVQVkg2`, loan officer Callum `N2lVS1w4EtoT3dr4eOWO`, Jake Toni `1SqpcpYtkf66sVj4eNEv`. Cost 1 credit per character (confirmed 1 Jan 2027: 557 chars = 557 credits; the estimate_only figure is the real charge). `account_get_usage` first; daily share = credits left / days to reset. Count characters in Python before generating; `estimate_only` is free.
+Narrator Adrian `eQ3CIG9xw3bKocVQVkg2`, loan officer Callum `N2lVS1w4EtoT3dr4eOWO`, Jake Toni `1SqpcpYtkf66sVj4eNEv`. Cost 1 credit per character (confirmed 1 Jan 2027: 557 chars = 557 credits; the estimate_only figure is the real charge). If the share is below the narrator's character count, use `skill/money-story-shorts/tools/chatterbox_fallback.py` (see lessons: setuptools<81, merge one-word sentences). `account_get_usage` first; daily share = credits left / days to reset. Count characters in Python before generating; `estimate_only` is free.
 Download from `content_url` (elevenlabsusercontent.com works; storage.googleapis.com is blocked), `ffmpeg -ac 1 -ar 48000 vo/n.wav`, `python3 hear.py whose/vo/n.wav` and compare every word.
 
 ## 4-5. Timeline and film

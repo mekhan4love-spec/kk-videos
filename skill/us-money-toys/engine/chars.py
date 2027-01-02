@@ -146,3 +146,5 @@ def coin(m,root,q):
 def person(m,root,q,who,own=REAL): o=m.own;m.own=own if who not in ('babu','officer') else INK; J=toy(m,root,q,'dadi' if 0 else who); m.own=o; return J
 def suitcase(m,M,own=INK):
     o=m.own;m.own=own; m.rbox(M,(0,.32,0),(.44,.31,.13),.06,(.20,.20,.20),1); m.tube(M,[(-.13,.62,0),(-.12,.71,0),(.12,.71,0),(.13,.62,0)],.025,(.1,.1,.1),1,0,8); rupee(m,M@TM(p=(0,.34,.135)),.32,(.95,.95,.95),1,.022); m.own=o
+STY.update( # doctor in teal scrubs (added 2 Jan 2027)
+ drb=dict(_B,leg=.55,kurta=.16,sh=.20,head=.258,col=(.16,.52,.56),trim=(.12,.42,.46),pant=(.16,.52,.56),hat='bun',stache=0,skin=(.36,.22,.13),hairc=(.04,.03,.03),hem=0,ear=1,glass=(.08,.08,.08),shoe=(.95,.95,.95)))
